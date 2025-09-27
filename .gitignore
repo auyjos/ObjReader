@@ -1,0 +1,23 @@
+# Rust
+/target/
+**/*.rs.bk
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# Sample files (optional - remove if you want to include them)
+sample.obj
+sample.mtl
+
+# Build artifacts
+*.d
